@@ -4,7 +4,7 @@
 
 # Redstone Multimeter Fabric
 
-Redstone Multimeter Fabric is a Fabric port of the original mod, making it available for the newest versions of Minecraft! The latest version of the mod ([v1.4.0](https://github.com/SpaceWalkerRS/redstone-multimeter-fabric/releases/tag/v1.4)) supports Minecraft 1.14-1.18 through [Fabric](https://fabricmc.net/) and Minecraft 1.13 through [Legacy Fabric](https://legacyfabric.net/).
+Redstone Multimeter Fabric is a Fabric port of the original mod, making it available for the newest versions of Minecraft! The latest version of the mod ([v1.5.0](https://github.com/SpaceWalkerRS/redstone-multimeter-fabric/releases/tag/v1.5)) supports Minecraft 1.14-1.18 through [Fabric](https://fabricmc.net/).
 
 ### Features
 
