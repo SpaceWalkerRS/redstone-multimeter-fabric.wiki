@@ -4,13 +4,18 @@
 
 # Redstone Multimeter Fabric
 
-Redstone Multimeter Fabric is a Fabric port of the original mod, making it available for the newest versions of Minecraft! The latest version of the mod ([v1.6](https://github.com/SpaceWalkerRS/redstone-multimeter-fabric/releases/tag/v1.6)) supports Minecraft 1.14-1.18 through [Fabric](https://fabricmc.net/) and 1.12.2 through [LiteLoader](http://www.liteloader.com) or [Forge](https://forums.minecraftforge.net).
+Redstone Multimeter Fabric is a Fabric port of the original mod, making it available for a wide range of Minecraft versions! The latest versions of the mod support Minecraft 1.14 and above through [Fabric](https://fabricmc.net/) or [Quilt](https://quiltmc.org/en/), and 1.7-1.14.4 through [Ornithe](https://ornithemc.net/).
 
 ### Features
 
-Redstone Multimeter allows you to track a myriad of redstone related events by placing virtual "meters" in the world. This makes it incredibly easy to see when blocks are e.g. powered or moved, and the order in which they do so. An overview of logged events is displayed in a HUD in the top left corner of the screen. This HUD has three components:
-- The meter list: Each meter gets its own row and simply displays its name here.
-- The primary event viewer: This is a graph showing logs of a 60 gt period. It usually shows logs of the past 60 gt, meaning you will see them scroll by in real-time. You can use the hotkeys to pause the HUD and scroll through the logs at your own pace.
-- The secondary event viewer: This graph is usually hidden, but when the HUD is paused, it will appear next to the primary event viewer. It shows the order of events within the selected tick.
+Redstone Multimeter allows you to track a myriad of redstone related events with virtual "meters" in the world. Each meter keeps track of whether the block it occupies is powered, activated, moved, ticked (or more!) at each moment in time. An overview of logged events is displayed in a timeline on the screen. This timeline makes it easy to see at a glance when a block was moved, or how long a block was powered for, or the order in which blocks activated.
 
-Check the other wiki pages for more details:
+Each meter is individually configurable. Properties that can be configured include the meter's location, name, color, and what type(s) of events it keeps track of.
+
+*Default Meter Properties* can be configured for each block in the game. When a meter is placed on a block, it will initially take on the default properties for that block.
+
+*Focus Mode* allows you to step through the logs one event at a time, seeing detailed information about the highlighted event, like the tick phase it occurred in, or event specific information, like the direction from which a shape update was received.
+
+The *Tick Phases* screen shows a detailed view of the server run loop and what order tick phases occur in.
+
+**Check out the other Wiki pages for more details!**
